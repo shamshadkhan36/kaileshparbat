@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kailash Parbat — Colaba, Mumbai | Since 1952</title>
+  <meta name="description" content="Founded by Shri Parsram Mulchandani. From Burns Road, Karachi (1942) to Azad Maidan (1947) and Colaba, Mumbai (1952) — experience Mumbai's iconic pure vegetarian chaats, Sindhi delicacies, and royal North Indian dining." />
+  <link rel="icon" type="image/png" href="assets/images/kp-favicon.png" />
+
+  <!-- Editorial Luxury Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Top Provenance Ribbon -->
+  <div class="top-ribbon">
+    <div class="container top-ribbon__inner">
+      <span>COLABA FLAGSHIP • 1ST PASTA LANE, MUMBAI</span>
+      <span class="top-ribbon__sep" aria-hidden="true">◆</span>
+      <span>100% PURE VEGETARIAN &amp; JAIN OPTIONS</span>
+      <span class="top-ribbon__sep" aria-hidden="true">◆</span>
+      <span>OPEN DAILY 11:00 AM – 11:30 PM</span>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#top" class="brand-lockup" aria-label="Kailash Parbat Colaba Home">
+        <img src="assets/images/kp-favicon.png" alt="KP Crest" class="brand-lockup__emblem" />
+        <div class="brand-lockup__text">
+          <span class="brand-lockup__name">Kailash Parbat</span>
+          <span class="brand-lockup__sub">Colaba • Since 1952</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#legacy">Our Legacy</a>
+        <a href="#menu">Signature Menu</a>
+        <a href="#feast">Sindhi Feast</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit Colaba</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="tasting-pill" id="tastingToggleBtn" aria-label="Open Tasting List">
+          <span class="tasting-pill__icon" aria-hidden="true">✦</span>
+          <span>Tasting List</span>
+          <span class="tasting-pill__count" id="tastingCount">0</span>
+        </button>
+        <a href="#visit" class="btn btn--primary btn--sm" data-scroll-reserve>Reserve Table</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#legacy" class="mobile-drawer__link">Our Legacy</a>
+      <a href="#menu" class="mobile-drawer__link">Signature Menu</a>
+      <a href="#feast" class="mobile-drawer__link">Sindhi Feast</a>
+      <a href="#gallery" class="mobile-drawer__link">Gallery</a>
+      <a href="#visit" class="mobile-drawer__link">Visit Colaba</a>
+      <a href="#visit" class="btn btn--primary mobile-drawer__cta" data-scroll-reserve>Reserve a Table</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__ornament hero__ornament--left" aria-hidden="true"></div>
+      <div class="hero__ornament hero__ornament--right" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="hero__crest-wrap">
+            <img src="assets/images/kp-logo.png" alt="Kailash Parbat Colaba Since 1952 Official Crest" class="hero__logo" />
+          </div>
+
+          <div class="eyebrow">
+            <span class="eyebrow__line"></span>
+            <span>ESTD. 1952 • COLABA, MUMBAI</span>
+            <span class="eyebrow__line"></span>
+          </div>
+
+          <h1 class="hero__title">
+            Mumbai’s Timeless Sanctuary of <em>Chaat</em> &amp; Royal Sindhi Dining
+          </h1>
+
+          <p class="hero__lead">
+            What began in 1942 on Karachi’s Burns Road with crisp Pani Puri blossomed in 1952 into Colaba’s most cherished pure vegetarian landmark — crafted with heirloom recipes passed down through generations.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#menu" class="btn btn--primary btn--lg">Explore Signature Menu</a>
+            <a href="#legacy" class="btn btn--outline btn--lg">Discover Our 1942 Story</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat-item">
+              <span class="stat-item__num">1942</span>
+              <span class="stat-item__label">Burns Road Origin</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-item__num">1952</span>
+              <span class="stat-item__label">Colaba Flagship</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-item__num">100%</span>
+              <span class="stat-item__label">Pure Vegetarian</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero-frame">
+            <div class="hero-frame__main">
+              <img src="assets/images/pani-puri.jpg" alt="Original 1942 Pani Puri served with chilled mint water and spiced potato filling" />
+              <div class="hero-frame__caption">
+                <span class="badge badge--gold">Since 1942</span>
+                <span>The Original Burns Road Pani Puri</span>
+              </div>
+            </div>
+
+            <div class="hero-frame__inset">
+              <img src="assets/images/royal-curry-feast.jpg" alt="Royal Heritage Vegetarian Curry and Naan Spread" />
+              <div class="hero-frame__inset-label">Royal Vegetarian Banquets</div>
+            </div>
+
+            <div class="hero-seal" aria-hidden="true">
+              <span>HERITAGE</span>
+              <strong>KP</strong>
+              <span>1952</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Heritage Marquee Band -->
+    <div class="provenance-band" aria-label="Heritage Milestones">
+      <div class="provenance-band__track">
+        <span>1942 BURNS ROAD, KARACHI</span>
+        <span class="diamond">◆</span>
+        <span>1947 AZAD MAIDAN, MUMBAI</span>
+        <span class="diamond">◆</span>
+        <span>1952 COLABA HINDU HOTEL</span>
+        <span class="diamond">◆</span>
+        <span>FOUNDED BY SHRI PARSRAM MULCHANDANI</span>
+        <span class="diamond">◆</span>
+        <span>AUTHENTIC SINDHI &amp; NORTH INDIAN CUISINE</span>
+        <span class="diamond">◆</span>
+        <span>1942 BURNS ROAD, KARACHI</span>
+        <span class="diamond">◆</span>
+        <span>1947 AZAD MAIDAN, MUMBAI</span>
+        <span class="diamond">◆</span>
+        <span>1952 COLABA HINDU HOTEL</span>
+        <span class="diamond">◆</span>
+        <span>FOUNDED BY SHRI PARSRAM MULCHANDANI</span>
+      </div>
+    </div>
+
+    <!-- Founder & Heritage Section -->
+    <section class="legacy-section" id="legacy">
+      <div class="container">
+        <div class="section-header section-header--light reveal">
+          <span class="section-kicker">THE FOUNDING CHRONICLE</span>
+          <h2 class="section-title">From a Humble Cart to Colaba’s Crown Jewel</h2>
+          <p class="section-subtitle">
+            Every puri cracked and every kadhi simmered at Kailash Parbat honors the resilience and hospitality of our founder, <strong>Shri Parsram Mulchandani</strong> (affectionately revered as <em>Bhau Parsram Sahib</em>).
+          </p>
+        </div>
+
+        <div class="legacy-grid">
+          <div class="founder-portrait reveal">
+            <div class="archival-frame">
+              <img src="assets/images/founder-heritage.jpg" alt="Founder Shri Parsram Mulchandani (Bhau Parsram Sahib) outside Kailash Parbat Hindu Hotel in Colaba" />
+              <div class="archival-plaque">
+                <span class="archival-plaque__title">Shri Parsram Mulchandani</span>
+                <span class="archival-plaque__sub">Founder — Bhau Parsram Sahib outside Kailash Parbat Hindu Hotel, Colaba</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline reveal">
+            <article class="timeline-card">
+              <div class="timeline-card__year">1942</div>
+              <div class="timeline-card__body">
+                <h3>Burns Road, Karachi</h3>
+                <p>
+                  Shri Parsram Mulchandani begins selling crisp, hand-crafted Pani Puri on Karachi’s famed Burns Road — quickly earning a devoted following for his signature chilled spiced water and tamarind blends.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-card__year">1947</div>
+              <div class="timeline-card__body">
+                <h3>Azad Maidan, Mumbai</h3>
+                <p>
+                  Following the Partition, displaced businessmen from Sindh were allotted stalls at Mumbai’s Azad Maidan. Carrying his recipes across borders, Bhau Parsram Sahib introduced Bombay to authentic Sindhi chaats.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-card__year">1952</div>
+              <div class="timeline-card__body">
+                <h3>The Colaba Flagship</h3>
+                <p>
+                  Establishing the iconic Colaba outlet in a modest space, his unwavering warmth and quality transformed it step-by-step into the full-fledged Kailash Parbat Hindu Hotel &amp; heritage dining destination.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Colaba Storefront Tribute Card -->
+        <div class="storefront-feature reveal">
+          <div class="storefront-feature__media">
+            <img src="assets/images/colaba-storefront.jpg" alt="Kailash Parbat Hindu Hotel illuminated Colaba storefront at night" />
+          </div>
+          <div class="storefront-feature__content">
+            <span class="badge badge--gold">Colaba Heritage Landmark</span>
+            <h3>Still Glowing in the Heart of Colaba</h3>
+            <p>
+              Seven decades later, the illuminated <em>Kailash Parbat Hindu Hotel</em> facade remains a beloved beacon in South Mumbai — welcoming film legends, visiting dignitaries, local families, and midnight chaat connoisseurs alike.
+            </p>
+            <div class="storefront-feature__quote">
+              “A meal at Colaba is never merely dinner; it is eighty years of Sindhi warmth served on every plate.”
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Menu Section -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">CURATED FROM OUR KITCHENS</span>
+          <h2 class="section-title">The Signature Culinary Collection</h2>
+          <p class="section-subtitle">
+            Prepared fresh to order using cold-pressed spices, pure cow ghee, and time-honored Sindhi &amp; Bombay street techniques. Add dishes to your Tasting List to share with our maitre d’.
+          </p>
+        </div>
+
+        <!-- Interactive Filters -->
+        <div class="menu-controls reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Menu Categories">
+            <button type="button" class="filter-tab is-active" data-category="all" role="tab" aria-selected="true">All Classics</button>
+            <button type="button" class="filter-tab" data-category="chaat" role="tab" aria-selected="false">Iconic Chaats</button>
+            <button type="button" class="filter-tab" data-category="colaba" role="tab" aria-selected="false">Colaba Favorites</button>
+            <button type="button" class="filter-tab" data-category="mains" role="tab" aria-selected="false">Sindhi &amp; Mains</button>
+            <button type="button" class="filter-tab" data-category="drinks" role="tab" aria-selected="false">Desserts &amp; Coolers</button>
+          </div>
+
+          <label class="jain-toggle">
+            <input type="checkbox" id="jainFilterCheckbox" />
+            <span class="jain-toggle__box" aria-hidden="true"></span>
+            <span>Jain Preparation Available</span>
+          </label>
+        </div>
+
+        <!-- Menu Grid (populated cleanly by JS with fallback SEO structure) -->
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <!-- Royal Sindhi Feast & Private Catering Showcase -->
+    <section class="feast-section" id="feast">
+      <div class="container">
+        <div class="feast-layout">
+          <div class="feast-copy reveal">
+            <span class="section-kicker">ROYAL SINDHI &amp; NORTH INDIAN BANQUETS</span>
+            <h2 class="section-title">Celebrate With a Grand Heirloom Table</h2>
+            <p class="feast-copy__lead">
+              Beyond our legendary chaat counter lies a deep culinary heritage of <strong>Sindhi comfort classics</strong> and <strong>rich North Indian gravies</strong> — curated for family celebrations, VIP corporate lunches, and bespoke outdoor catering across Mumbai.
+            </p>
+
+            <div class="feast-highlights">
+              <div class="feast-highlight">
+                <div class="feast-highlight__icon">✦</div>
+                <div>
+                  <h4>Authentic Sindhi Dastarkhwan</h4>
+                  <p>Tangy Sindhi Kadhi studded with drumsticks &amp; okra, Seyal Bhaji, spiced Tawa Pulao, crispy Aloo Tuk, and roasted Papad.</p>
+                </div>
+              </div>
+              <div class="feast-highlight">
+                <div class="feast-highlight__icon">✦</div>
+                <div>
+                  <h4>Slow-Simmered Mughlai &amp; Punjabi Mains</h4>
+                  <p>Velvety Paneer Lababdar, Malai Kofta, 24-hour Dal Makhani, Subz Jalfrezi, and blistered Butter Garlic Naan straight from the tandoor.</p>
+                </div>
+              </div>
+              <div class="feast-highlight">
+                <div class="feast-highlight__icon">✦</div>
+                <div>
+                  <h4>Live Colaba Chaat Counter</h4>
+                  <p>Bring our uniformed 1952-style live Pani Puri, Bhel, and Pav Bhaji stations to weddings, milestone anniversaries, and private galas.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="feast-copy__cta">
+              <button type="button" class="btn btn--primary btn--lg" id="cateringInquiryBtn">Inquire for Private Dining &amp; Catering</button>
+            </div>
+          </div>
+
+          <div class="feast-visuals reveal">
+            <div class="feast-card feast-card--top">
+              <img src="assets/images/sindhi-feast.jpg" alt="Authentic Sindhi Feast featuring Sindhi Kadhi, Tawa Pulao, Bhindi, and Masala Chaas" />
+              <div class="feast-card__label">
+                <span>Heritage Specialty</span>
+                <strong>The Complete Sindhi Feast</strong>
+              </div>
+            </div>
+            <div class="feast-card feast-card--bottom">
+              <img src="assets/images/royal-curry-feast.jpg" alt="Royal North Indian Vegetarian Feast with Paneer, Kofta, Dal Makhani and Naan" />
+              <div class="feast-card__label">
+                <span>Family Dining</span>
+                <strong>Royal Vegetarian Curry Table</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Editorial Gallery -->
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">A VISUAL TASTING</span>
+          <h2 class="section-title">Moments, Flavors &amp; Heritage</h2>
+          <p class="section-subtitle">Click any photograph to inspect the dish details in full screen.</p>
+        </div>
+
+        <div class="gallery-bento" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Visit Colaba & Interactive Table Reservation -->
+    <section class="visit-section" id="visit">
+      <div class="container">
+        <div class="visit-grid">
+          <div class="visit-info reveal">
+            <span class="section-kicker">THE COLABA FLAGSHIP</span>
+            <h2 class="section-title">Dine With Us in South Mumbai</h2>
+            <p class="visit-info__desc">
+              Nestled steps away from the Gateway of India and Regal Cinema, our Colaba flagship welcomes guests with gracious service, air-conditioned family dining halls, and our bustling street-facing chaat counter.
+            </p>
+
+            <div class="visit-details">
+              <div class="visit-detail">
+                <span class="visit-detail__label">Flagship Address</span>
+                <p>5, Sheela Mahal, 1st Pasta Lane, Colaba, Mumbai 400005, Maharashtra</p>
+              </div>
+              <div class="visit-detail">
+                <span class="visit-detail__label">Dining Hours</span>
+                <p>Monday – Sunday: 11:00 AM – 11:30 PM (No Afternoon Break)</p>
+              </div>
+              <div class="visit-detail">
+                <span class="visit-detail__label">Dietary &amp; Hospitality</span>
+                <p>100% Pure Vegetarian Kitchen • Dedicated Jain Preparations • Family &amp; Group Seating</p>
+              </div>
+              <div class="visit-detail">
+                <span class="visit-detail__label">Concierge Desk</span>
+                <p>+91 (022) 2284 4016 • hospitality@kailashparbatcolaba.in</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reservation-card reveal">
+            <div class="reservation-card__header">
+              <span class="badge badge--maroon">Instant Concierge</span>
+              <h3>Reserve Your Table</h3>
+              <p>Secure priority seating or submit a private catering inquiry.</p>
+            </div>
+
+            <form id="reservationForm" class="reservation-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="guestName">Full Name</label>
+                  <input type="text" id="guestName" name="guestName" placeholder="e.g. Aarav Advani" required />
+                </div>
+                <div class="form-group">
+                  <label for="guestPhone">Phone / WhatsApp</label>
+                  <input type="tel" id="guestPhone" name="guestPhone" placeholder="+91 98XXX XXXXX" required />
+                </div>
+              </div>
+
+              <div class="form-row form-row--3">
+                <div class="form-group">
+                  <label for="resDate">Date</label>
+                  <input type="date" id="resDate" name="resDate" required />
+                </div>
+                <div class="form-group">
+                  <label for="resTime">Time Slot</label>
+                  <select id="resTime" name="resTime" required>
+                    <option value="12:30 PM">12:30 PM (Lunch)</option>
+                    <option value="1:30 PM">1:30 PM (Lunch)</option>
+                    <option value="5:30 PM">5:30 PM (Chaat Hour)</option>
+                    <option value="7:30 PM" selected>7:30 PM (Dinner)</option>
+                    <option value="8:30 PM">8:30 PM (Dinner)</option>
+                    <option value="9:45 PM">9:45 PM (Late Dinner)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="resGuests">Guests</label>
+                  <select id="resGuests" name="resGuests" required>
+                    <option value="2 Guests">2 Guests</option>
+                    <option value="4 Guests" selected>4 Guests</option>
+                    <option value="6 Guests">6 Guests</option>
+                    <option value="8+ Family Table">8+ Family Table</option>
+                    <option value="Private Dining / Catering (20+)">Catering (20+)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="resExperience">Experience Preference</label>
+                  <select id="resExperience" name="resExperience">
+                    <option value="Heritage AC Dining Hall">Heritage AC Dining Hall</option>
+                    <option value="Chaat Tasting &amp; Family Booth">Chaat Tasting &amp; Family Booth</option>
+                    <option value="Royal Sindhi Feast Table">Royal Sindhi Feast Table</option>
+                    <option value="Private Event / Catering Inquiry">Private Event / Catering Inquiry</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="resDiet">Dietary Preference</label>
+                  <select id="resDiet" name="resDiet">
+                    <option value="Standard Pure Veg">Standard Pure Veg</option>
+                    <option value="Jain Menu (No Onion/Garlic)">Jain Menu (No Onion/Garlic)</option>
+                    <option value="Less Spicy / Kid-Friendly">Less Spicy / Kid-Friendly</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="resNotes">Special Requests or Pre-Selected Dishes</label>
+                <textarea id="resNotes" name="resNotes" rows="2" placeholder="Anniversary table, high chair, or dishes from your Tasting List..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full btn--lg">Confirm Table Request</button>
+            </form>
+
+            <div class="reservation-success" id="reservationSuccess" hidden>
+              <div class="reservation-success__seal">✓</div>
+              <h4>Namaste! Your Request is Confirmed</h4>
+              <p id="reservationSummary"></p>
+              <button type="button" class="btn btn--outline" id="newReservationBtn">Modify or Book Another Table</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Heritage Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/kp-logo.png" alt="Kailash Parbat Colaba Since 1952" class="footer-brand__logo" />
+        <p class="footer-brand__tag">
+          Honoring the legacy of Shri Parsram Mulchandani — serving authentic Sindhi delicacies, Bombay chaats, and pure vegetarian hospitality since 1952.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h5>Explore</h5>
+          <a href="#legacy">1942–1952 Legacy</a>
+          <a href="#menu">Signature Menu</a>
+          <a href="#feast">Sindhi Feast</a>
+          <a href="#gallery">Visual Gallery</a>
+        </div>
+        <div>
+          <h5>Colaba Flagship</h5>
+          <span>1st Pasta Lane, Colaba</span>
+          <span>Mumbai 400005</span>
+          <span>Open Daily 11 AM – 11:30 PM</span>
+          <a href="#visit">Reserve a Table</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <span>© 2026 Kailash Parbat Colaba • Since 1952</span>
+        <span>100% Pure Vegetarian Heritage Restaurant</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Tasting List Drawer -->
+  <aside class="tasting-drawer" id="tastingDrawer" aria-hidden="true">
+    <div class="tasting-drawer__backdrop" id="tastingBackdrop"></div>
+    <div class="tasting-drawer__panel" role="dialog" aria-label="Your Curated Tasting List">
+      <div class="tasting-drawer__head">
+        <div>
+          <span class="section-kicker">CURATED SELECTION</span>
+          <h3>Your Tasting List</h3>
+        </div>
+        <button type="button" class="icon-close" id="tastingCloseBtn" aria-label="Close Tasting List">✕</button>
+      </div>
+      <div class="tasting-drawer__body" id="tastingItems"></div>
+      <div class="tasting-drawer__foot">
+        <div class="tasting-total">
+          <span>Estimated Tasting Value</span>
+          <strong id="tastingTotal">₹0</strong>
+        </div>
+        <button type="button" class="btn btn--primary btn--full" id="attachToReservationBtn">Attach Dishes to Table Booking</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Dish & Photo Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox__backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox__dialog" role="dialog" aria-modal="true" aria-label="Image Inspection">
+      <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Close Lightbox">✕</button>
+      <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+      <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next image">›</button>
+      <div class="lightbox__media">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <div class="lightbox__caption">
+        <span class="badge badge--gold" id="lightboxTag"></span>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
