@@ -77,11 +77,11 @@ const DISHES = [
     id: 'aloo-paratha',
     name: 'Tandoori Stuffed Aloo Paratha',
     category: 'colaba',
-    tag: 'Ghee Roasted',
+    tag: 'Tandoor Classic',
     jain: false,
     image: 'assets/images/aloo-paratha.jpg',
     description:
-      'Flaky whole-wheat flatbread generously stuffed with coriander-spiced mashed potatoes, brushed with pure ghee and served with chana masala and cool raita.'
+      'Flaky whole-wheat flatbread generously stuffed with coriander-spiced mashed potatoes, roasted golden on the tawa and served with chana masala and cool raita.'
   },
   {
     id: 'sindhi-feast',
@@ -233,6 +233,37 @@ const GALLERY_ITEMS = [
 ];
 
 const CATERING_MENUS = {
+  chaatparty: {
+    badge: 'Modern Chaat Party Collection • Min. 100 Guests',
+    title: 'The Chaat Party Collection & Live Counter Add-Ons',
+    subtitle: 'Traditional Taste. Contemporary Celebrations. Build your gathering by selecting favourites across every course and optional live station.',
+    courses: [
+      {
+        title: '01 • Chaat & Street-Food Classics (Choose Any 3)',
+        items: 'Mumbai Pani Puri Shots, Dahi Puri Clouds, Crispy Sev Puri Crunch, Dahi Wada Royale, Bhalla Papdi Chaat, Mexican Masala Sev Puri, Tandoori Aloo Tikki Chaat, Samosa Chaat Bazaar & Dahi Khasta Kachori.'
+      },
+      {
+        title: '02 • Hot Bites & Live-Favourites (Choose Any 2)',
+        items: 'Ragda Pattice Street Bowl, Punjabi Chole Kulcha Bowl (BheeChollay), Chana Bread Chaat, Dal Pakwan Duo, Mini Italian-Style Veg Pizzettas, Idli with Three Chutneys, Tricolour Dhokla Bites & Amritsari Punjabi Samosa.'
+      },
+      {
+        title: '03 & 04 • Signature Main & Indian Dessert Studio',
+        items: 'Mains (Choose 1): Mumbai Pav Bhaji Experience, Chole Bhature – Punjabi Classic, or Royal Veg Biryani with Cooling Raita. Desserts (Choose 1): Gulab Jamun Meltaways, Rasgulla, Malai Sandwich Mithai, Gajar Halwa or Moong Dal Sheera.'
+      },
+      {
+        title: 'Live Starters Add-On (Choose Any 2)',
+        items: 'American Corn Roll, Cheese Balls, Cocktail Samosa, Methi Kebab, Mix Pakodas & Kashmiri Roll.'
+      },
+      {
+        title: 'Live Counters & Refreshments',
+        items: 'Dosa Live Station (Sada, Masala, Mysore), Fresh Fruit Garden, Mocktail & Juice Bar, Pasta Live Station, Hot Tea & Coffee Service, Traditional Chilled Thandai & Barbecue Sizzler Counter (Paneer, Aloo, Gobi).'
+      },
+      {
+        title: 'Sweet Finishes & Table Inclusions',
+        items: 'Royal Falooda Kulfi, Punjabi Kulfi with Falooda, Vanilla Ice Cream with Chocolate Drizzle — plus Fresh Green Salad, Papad, Pickle, Crockery, Cutlery, Paper Napkins & Table Cover.'
+      }
+    ]
+  },
   hitea: {
     badge: 'Minimum 100 Persons',
     title: 'Hi-Tea Menu for Sundown Wedding Pheras',
@@ -244,7 +275,7 @@ const CATERING_MENUS = {
       },
       {
         title: 'Live Chaat & Tawa Selections',
-        items: 'Sindhi Pani Puri, Sindhi Button Papdi, Delhi Desi Ghee Tikki Chaat, Bhalla Papdi Chaat, Navrattan Mix Tawa Chaat.'
+        items: 'Sindhi Pani Puri, Sindhi Button Papdi, Delhi Tikki Chaat, Bhalla Papdi Chaat, Navrattan Mix Tawa Chaat.'
       },
       {
         title: 'Regional & Street Classics (Choose Any Two Live)',
@@ -263,7 +294,7 @@ const CATERING_MENUS = {
       },
       {
         title: 'Live Counters & Indian Mains',
-        items: '2 Live Counters (Pani Puri + Dosa Counter or Desi Ghee Tikki Chaat), Paneer Makhanwala / Kadai / Tikka Masala, Veg Bhuna / Malai Kofta, Sindhi Curry or Dal Palak (Sai Bhaji), Hyderabadi Biryani, Raita & Masala Koki / Naan.'
+        items: '2 Live Counters (Pani Puri + Dosa Counter or Delhi Tikki Chaat), Paneer Makhanwala / Kadai / Tikka Masala, Veg Bhuna / Malai Kofta, Sindhi Curry or Dal Palak (Sai Bhaji), Hyderabadi Biryani, Raita & Masala Koki / Naan.'
       },
       {
         title: 'Oriental Kitchen, Sweets & Ice Cream',
@@ -278,7 +309,7 @@ const CATERING_MENUS = {
     courses: [
       {
         title: '3 Live Counters & Mobile Starters',
-        items: '3 Welcome Drinks, 3 Mobile Starters (Paneer Chilly, Cheese Corn Snow Ball, Chilly Garlic Mushroom, Veg 65), plus 3 Live Stations: Pani Puri, 3-Type Dosa Counter & Desi Ghee Tikki or Navrattan Tawa Chaat.'
+        items: '3 Welcome Drinks, 3 Mobile Starters (Paneer Chilly, Cheese Corn Snow Ball, Chilly Garlic Mushroom, Veg 65), plus 3 Live Stations: Pani Puri, 3-Type Dosa Counter & Delhi Tikki or Navrattan Tawa Chaat.'
       },
       {
         title: 'Royal Indian & Oriental Spread',
@@ -301,7 +332,7 @@ const CATERING_MENUS = {
       },
       {
         title: '4 Live Culinary Stations & Grand Mains',
-        items: 'Pani Puri Counter, 3-Type Dosa Counter, 2-Type Pizza Corner & Desi Ghee Tikki / Navrattan Tawa Chaat, alongside Paneer Lababdar, Mushroom Keema Pav, Sindhi Curry, Sai Bhaji, Koki & Khow Sey Soup.'
+        items: 'Pani Puri Counter, 3-Type Dosa Counter, 2-Type Pizza Corner & Delhi Tikki / Navrattan Tawa Chaat, alongside Paneer Lababdar, Mushroom Keema Pav, Sindhi Curry, Sai Bhaji, Koki & Khow Sey Soup.'
       },
       {
         title: 'Patisserie, Fruit & Fire/Ice Paan',
@@ -386,7 +417,7 @@ const GOOGLE_REVIEWS = [
 const state = {
   category: 'all',
   jainOnly: false,
-  cateringTier: 'hitea',
+  cateringTier: 'chaatparty',
   lightboxIndex: 0,
   activeGallerySource: GALLERY_ITEMS
 };
