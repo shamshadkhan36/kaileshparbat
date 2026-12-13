@@ -8,7 +8,6 @@ const DISHES = [
     name: 'Original 1942 Pani Puri',
     category: 'chaat',
     tag: 'Since 1942',
-    price: 160,
     jain: true,
     image: 'assets/images/pani-puri.jpg',
     description:
@@ -19,7 +18,6 @@ const DISHES = [
     name: 'Colaba Bombay Bhel Puri',
     category: 'chaat',
     tag: 'Chaat Counter Icon',
-    price: 175,
     jain: true,
     image: 'assets/images/bhel-puri.jpg',
     description:
@@ -30,7 +28,6 @@ const DISHES = [
     name: 'KP Signature Ragda Pattice',
     category: 'chaat',
     tag: 'House Favorite',
-    price: 210,
     jain: true,
     image: 'assets/images/ragda-pattice.jpg',
     description:
@@ -41,7 +38,6 @@ const DISHES = [
     name: 'Chole Samosa Platter',
     category: 'chaat',
     tag: 'Crisp & Hearty',
-    price: 220,
     jain: false,
     image: 'assets/images/chole-samosa.jpg',
     description:
@@ -52,7 +48,6 @@ const DISHES = [
     name: 'Colaba Butter Pav Bhaji',
     category: 'colaba',
     tag: 'Colaba Classic',
-    price: 260,
     jain: true,
     image: 'assets/images/pav-bhaji.jpg',
     description:
@@ -63,7 +58,6 @@ const DISHES = [
     name: 'Bombay Masala Club Sandwich',
     category: 'colaba',
     tag: 'All-Day Favorite',
-    price: 245,
     jain: true,
     image: 'assets/images/grilled-sandwich.jpg',
     description:
@@ -74,7 +68,6 @@ const DISHES = [
     name: 'Amritsari Chole Bhature',
     category: 'colaba',
     tag: 'Signature Plate',
-    price: 295,
     jain: false,
     image: 'assets/images/chole-bhature.jpg',
     description:
@@ -85,7 +78,6 @@ const DISHES = [
     name: 'Tandoori Stuffed Aloo Paratha',
     category: 'colaba',
     tag: 'Ghee Roasted',
-    price: 240,
     jain: false,
     image: 'assets/images/aloo-paratha.jpg',
     description:
@@ -96,7 +88,6 @@ const DISHES = [
     name: 'Authentic Sindhi Royal Feast',
     category: 'mains',
     tag: 'Heirloom Table',
-    price: 680,
     jain: true,
     image: 'assets/images/sindhi-feast.jpg',
     description:
@@ -107,29 +98,46 @@ const DISHES = [
     name: 'Grand Vegetarian Curry Spread',
     category: 'mains',
     tag: "Chef's Banquet",
-    price: 740,
     jain: true,
     image: 'assets/images/royal-curry-feast.jpg',
     description:
       'A royal table of Paneer Lababdar, Malai Paneer, golden Veg Kofta curry, 24-hour Dal Makhani, Subz Jalfrezi, aromatic biryani, and blistered Butter Garlic Naan.'
   },
   {
+    id: 'dahi-batata-puri',
+    name: 'Dahi Batata Puri',
+    category: 'chaat',
+    tag: 'Guest Favorite',
+    jain: true,
+    image: 'assets/images/dahi-batata-puri.jpg',
+    description:
+      'Crisp puris stuffed with spiced potatoes, drenched in chilled sweetened yogurt, tamarind & mint chutneys, fine golden sev, ruby pomegranate pearls, and fresh coriander.'
+  },
+  {
     id: 'kulfi-falooda',
     name: 'Royal Rose & Kulfi Falooda',
     category: 'drinks',
     tag: 'Since 1952',
-    price: 230,
     jain: true,
     image: 'assets/images/kulfi-falooda.jpg',
     description:
       'Chilled rose-kissed vermicelli layered with rabri malai, hand-churned malai kulfi wedge, pistachio ice cream scoop, and fragrant damask rose syrup.'
   },
   {
+    id: 'dry-fruit-lassi',
+    name: 'Saffron Dry Fruit Lassi',
+    category: 'drinks',
+    tag: 'House Special',
+    jain: true,
+    image: 'assets/images/dry-fruit-lassi.jpg',
+    description:
+      'Rich hand-churned saffron lassi served in a classic tall glass mug and crowned generously with sliced almonds, pistachios, and golden raisins.'
+  },
+  {
     id: 'chaas-lassi',
     name: 'Masala Chaas & Malai Lassi',
     category: 'drinks',
     tag: 'House Coolers',
-    price: 145,
     jain: true,
     image: 'assets/images/chaas-lassi.jpg',
     description:
@@ -153,10 +161,10 @@ const GALLERY_ITEMS = [
     size: 'normal'
   },
   {
-    image: 'assets/images/kulfi-falooda.jpg',
-    tag: 'Sweet Finale',
-    title: 'Royal Rose & Kulfi Falooda',
-    desc: 'Pistachio scoop, malai kulfi, rabri, and golden falooda vermicelli.',
+    image: 'assets/images/colaba-mural.jpg',
+    tag: 'Inside Colaba',
+    title: 'Heritage Wall Mural',
+    desc: 'Illustrated story inside our Colaba dining hall chronicling our journey from Burns Road to Bombay.',
     size: 'normal'
   },
   {
@@ -167,24 +175,24 @@ const GALLERY_ITEMS = [
     size: 'wide'
   },
   {
-    image: 'assets/images/chole-bhature.jpg',
-    tag: 'Colaba Favorite',
-    title: 'Fluffy Golden Chole Bhature',
-    desc: 'Hand-rolled bhaturas paired with slow-cooked spiced chickpeas.',
+    image: 'assets/images/dahi-batata-puri.jpg',
+    tag: 'Guest Favorite',
+    title: 'Chilled Dahi Batata Puri',
+    desc: 'Topped with chilled curd, crisp yellow sev, and fresh pomegranate jewels.',
     size: 'normal'
   },
   {
     image: 'assets/images/colaba-storefront.jpg',
     tag: 'Colaba Landmark',
-    title: 'Kailash Parbat Hindu Hotel Tonight',
+    title: 'Kailash Parbat Hindu Hotel at Night',
     desc: 'Our illuminated Colaba flagship welcoming guests seven decades on.',
     size: 'normal'
   },
   {
-    image: 'assets/images/pav-bhaji.jpg',
-    tag: 'Bombay Icon',
-    title: 'Tawa Butter Pav Bhaji',
-    desc: 'Rich spiced vegetable mash topped with melting butter and soft pav.',
+    image: 'assets/images/dining-chandelier.jpg',
+    tag: 'First-Floor AC Hall',
+    title: 'Chandelier Family Dining Room',
+    desc: 'Comfortable air-conditioned seating upstairs for unhurried family meals.',
     size: 'normal'
   },
   {
@@ -195,6 +203,27 @@ const GALLERY_ITEMS = [
     size: 'wide'
   },
   {
+    image: 'assets/images/dry-fruit-lassi.jpg',
+    tag: 'Refreshing Classic',
+    title: 'Saffron Dry Fruit Lassi',
+    desc: 'Creamy saffron lassi loaded with pistachios, almonds, and raisins.',
+    size: 'normal'
+  },
+  {
+    image: 'assets/images/colaba-storefront-day.jpg',
+    tag: '1st Pasta Lane',
+    title: 'Colaba Flagship Facade',
+    desc: 'Our iconic red storefront on 1st Pasta Lane, Colaba.',
+    size: 'normal'
+  },
+  {
+    image: 'assets/images/kulfi-falooda.jpg',
+    tag: 'Sweet Finale',
+    title: 'Royal Rose & Kulfi Falooda',
+    desc: 'Pistachio scoop, malai kulfi, rabri, and golden falooda vermicelli.',
+    size: 'normal'
+  },
+  {
     image: 'assets/images/chole-samosa.jpg',
     tag: 'Evening Chaat',
     title: 'Crisp Samosa & Chole',
@@ -203,10 +232,161 @@ const GALLERY_ITEMS = [
   }
 ];
 
+const CATERING_MENUS = {
+  hitea: {
+    badge: 'Minimum 100 Persons',
+    title: 'Hi-Tea Menu for Sundown Wedding Pheras',
+    subtitle: 'Curated live street-food & hot beverage hospitality for daytime pheras, mehendi, and sundown gatherings.',
+    courses: [
+      {
+        title: 'Welcome & Hot Beverages',
+        items: 'Assorted Soft Drinks, Mineral Water Bottles, Freshly Brewed Tea & Coffee with Biscuits, and Warm Malai Dhokla.'
+      },
+      {
+        title: 'Live Chaat & Tawa Selections',
+        items: 'Sindhi Pani Puri, Sindhi Button Papdi, Delhi Desi Ghee Tikki Chaat, Bhalla Papdi Chaat, Navrattan Mix Tawa Chaat.'
+      },
+      {
+        title: 'Regional & Street Classics (Choose Any Two Live)',
+        items: 'Punjabi Chole Bhature & Kulcha, Amritsari Grilled Kulcha, Mumbai Amul Pav Bhaji, Sindhi Tikki Cholley with Pav, Dadar Spl Vada Pav, Soorti Moong Dal Chilla, Dakshin Dosa, Cheese Masala Uttappa, Lava Idli & Veg Cheese Grilled Sandwich.'
+      }
+    ]
+  },
+  deluxe: {
+    badge: 'Grand Celebration Menu',
+    title: 'Kailash Parbat Deluxe Catering Menu',
+    subtitle: 'Complete multi-cuisine vegetarian banquet with welcome mocktails, mobile starters, live counters, Indian & Chinese mains, and traditional sweets.',
+    courses: [
+      {
+        title: 'Welcome Drinks & Mobile Starters',
+        items: '3 Welcome Drinks (Fruit Punch, Virgin Mojito, Blue Lagoon, Chili Guava & more) + 3 Mobile Starters (Cheese Dragon Roll, Paneer Peri Peri, Harabhara Kabab, Kaju Methi Kabab, Dry Manchurian).'
+      },
+      {
+        title: 'Live Counters & Indian Mains',
+        items: '2 Live Counters (Pani Puri + Dosa Counter or Desi Ghee Tikki Chaat), Paneer Makhanwala / Kadai / Tikka Masala, Veg Bhuna / Malai Kofta, Sindhi Curry or Dal Palak (Sai Bhaji), Hyderabadi Biryani, Raita & Masala Koki / Naan.'
+      },
+      {
+        title: 'Oriental Kitchen, Sweets & Ice Cream',
+        items: 'Veg Hakka / Burnt Garlic Noodles, Fried Rice & Manchurian Gravy, Dry Fruit Gulab Jamun with Rabdi, Jalebi Rabdi, Malai Malpua Rabdi, plus Ice Cream Parlour & Salads.'
+      }
+    ]
+  },
+  superdeluxe: {
+    badge: 'Enhanced Banquet Curation',
+    title: 'Kailash Parbat Super Deluxe Menu',
+    subtitle: 'Expands upon our Deluxe spread with three live counters, steaming Oriental soups, five-fruit display, and a dedicated Paan & Mukhwas bar.',
+    courses: [
+      {
+        title: '3 Live Counters & Mobile Starters',
+        items: '3 Welcome Drinks, 3 Mobile Starters (Paneer Chilly, Cheese Corn Snow Ball, Chilly Garlic Mushroom, Veg 65), plus 3 Live Stations: Pani Puri, 3-Type Dosa Counter & Desi Ghee Tikki or Navrattan Tawa Chaat.'
+      },
+      {
+        title: 'Royal Indian & Oriental Spread',
+        items: 'Paneer Afghani / Lababdar, Dry Fruit Navrattan Kurma, Kaju Mushroom on Tawa with Pav, Sindhi Curry & Sai Bhaji, Kashmiri Pulav, Sindhi Chapati & Methi Koki, plus Hot & Sour / Manchow Soups & Oriental mains.'
+      },
+      {
+        title: 'Sweet Corner, Fruit & Paan Bar',
+        items: 'Akhrot Halwa, Tawa Mithai & Jalebi Rabdi, Mix Ice Cream Parlour or Falooda Kulfi, Five-Fruit Seasonal Counter, and Traditional Paan & Mukhwas Corner.'
+      }
+    ]
+  },
+  maharaja: {
+    badge: 'Signature Royal Wedding Feast',
+    title: 'Kailash Parbat Maharaja Menu',
+    subtitle: 'Our flagship celebration experience featuring a 5-type live mocktail bar, 4 live stations, chocolate fountain, and fire & ice paan.',
+    courses: [
+      {
+        title: 'Live Mocktail Bar & 4 Mobile Starters',
+        items: 'Live Mocktail Counter (5 Types), 3 Welcome Drinks, and 4 Passing Starters including Pani Puri Shots, Cheese Tukdi, Cheese Dragon Roll & Paneer Schezwan.'
+      },
+      {
+        title: '4 Live Culinary Stations & Grand Mains',
+        items: 'Pani Puri Counter, 3-Type Dosa Counter, 2-Type Pizza Corner & Desi Ghee Tikki / Navrattan Tawa Chaat, alongside Paneer Lababdar, Mushroom Keema Pav, Sindhi Curry, Sai Bhaji, Koki & Khow Sey Soup.'
+      },
+      {
+        title: 'Patisserie, Fruit & Fire/Ice Paan',
+        items: '3 Types of Pastries or Chocolate Fountain, Seasonal Five-Fruit Corner, Mix Ice Cream Parlour / Falooda Kulfi, and Varieties of Paan including Fire Paan & Ice Paan.'
+      }
+    ]
+  },
+  darbar: {
+    badge: 'Traditional & Ceremonial',
+    title: 'Darbar Menu & Khaas Sindhi Ceremonial Menus',
+    subtitle: 'Specially crafted for Bhog Sahib, Behrana Sahib, Vedi, Thread Ceremonies, and intimate family darbars honoring 70+ years of Sindhi tradition.',
+    courses: [
+      {
+        title: 'Khaas Menu – 1 (Bhog / Behrana Sahib)',
+        items: 'Sindhi Pulav, Palak Paneer, Bhee Batata (Lotus Stem & Potato), Chana Dal, Bundi Raita, Mix Bhajia, Gulab Jamun, Sindhi Roti, Bread, Salad, Chatni, Papad & Achar.'
+      },
+      {
+        title: 'Khaas Menu – 2 (Traditional Sindhi Feast)',
+        items: 'Plain Rice, Paneer Kurma, Dry Mix Bhaji, Sindhi Curry, Sana Bhajia, Aloo Bundi Raita, Mohan Thaal, Sindhi Roti, Bread, Salad, Chatni, Papad & Achar.'
+      },
+      {
+        title: 'Darbar Platter & Optional Live Add-ons',
+        items: 'Paneer Lajawab, Veg Gajjar Methi Masala, Bhugal Rice, Masala Koki, Malai Malpua & Shrikhand — with optional Sarson Ka Saag–Makai Di Roti, Kadai Milk, Malai Ice Gola & KP Spl. Falooda Kulfi.'
+      }
+    ]
+  }
+};
+
+const GOOGLE_REVIEWS = [
+  {
+    author: 'Rajesh Hemdev',
+    badge: 'Local Guide • 81 reviews',
+    stars: 5,
+    date: 'a month ago',
+    featured: true,
+    quote:
+      "One of those legendary eateries which doesn't have to improvise the food preparations. Their traditional Sindhi food continues with the traditional culinary preparations much to the delight of foodies. Kudos!! Keep serving the magical Chole Bature, Samosas, Pattis, Koki, Chats, Curry Chawal et al. A Gourmet delight indeed.",
+    tags: ['Food 5/5', 'Service 5/5', 'Atmosphere 5/5', 'Traditional Sindhi']
+  },
+  {
+    author: 'Vatsla Pandey',
+    badge: 'Local Guide • 103 reviews',
+    stars: 5,
+    date: 'a month ago',
+    featured: false,
+    quote:
+      'Comfortable air-conditioned seating on the first floor, making it a pleasant spot to sit back and enjoy delicious chaat. Tried Special Mix Chaat, Chikoo Shake, Dry Fruit Lassi, Dahi Batata Poori, and Delhi Tikki Chaat — everything was delicious and service was prompt, warm, and courteous.',
+    tags: ['Dine in', 'Food 5/5', 'Service 5/5', 'AC First Floor']
+  },
+  {
+    author: 'Aryan Gautam',
+    badge: 'Local Guide • 35 reviews',
+    stars: 5,
+    date: 'a month ago',
+    featured: false,
+    quote:
+      'We tried the chaat here and loved all the types we tried — mixed chaat, papdi chaat, samosa chaat, and also the milkshakes. The food is absolutely delicious and service is very fast.',
+    tags: ['Dine in', 'Food 5/5', 'Service 5/5', 'Indoor Dining']
+  },
+  {
+    author: 'Jessica Sonavane',
+    badge: 'Local Guide • 37 reviews',
+    stars: 5,
+    date: '3 weeks ago',
+    featured: false,
+    quote:
+      'Visited Kailash Parbat in Colaba and enjoyed the Dahi Puri. The ambience and aesthetics of the restaurant are lovely, making it a nice place to hang out with friends.',
+    tags: ['Dine in', 'Dahi Puri', 'Lovely Ambience']
+  },
+  {
+    author: 'Yusuf Kagalwala',
+    badge: 'Local Guide • 52 reviews',
+    stars: 4,
+    date: 'a month ago',
+    featured: false,
+    quote:
+      'The chaat is amazing here — Sev Puri and Pani Puri are best. Classic heritage restaurant style with an AC dining area and an upgraded dining space opposite the original shop.',
+    tags: ['Pani Puri', 'Sev Puri', 'Samosa', 'Dahi Puri']
+  }
+];
+
 const state = {
   category: 'all',
   jainOnly: false,
-  tastingList: [],
+  cateringTier: 'hitea',
   lightboxIndex: 0,
   activeGallerySource: GALLERY_ITEMS
 };
@@ -215,17 +395,11 @@ const state = {
 const siteHeader = document.getElementById('siteHeader');
 const menuGrid = document.getElementById('menuGrid');
 const galleryGrid = document.getElementById('galleryGrid');
+const reviewsGrid = document.getElementById('reviewsGrid');
+const cateringPanel = document.getElementById('cateringPanel');
+const cateringTabs = document.querySelectorAll('.catering-tab');
 const filterTabs = document.querySelectorAll('.filter-tab');
 const jainCheckbox = document.getElementById('jainFilterCheckbox');
-
-const tastingDrawer = document.getElementById('tastingDrawer');
-const tastingToggleBtn = document.getElementById('tastingToggleBtn');
-const tastingCloseBtn = document.getElementById('tastingCloseBtn');
-const tastingBackdrop = document.getElementById('tastingBackdrop');
-const tastingItemsEl = document.getElementById('tastingItems');
-const tastingCountEl = document.getElementById('tastingCount');
-const tastingTotalEl = document.getElementById('tastingTotal');
-const attachToReservationBtn = document.getElementById('attachToReservationBtn');
 
 const lightbox = document.getElementById('lightbox');
 const lightboxImg = document.getElementById('lightboxImg');
@@ -255,9 +429,7 @@ function renderMenu() {
   });
 
   menuGrid.innerHTML = filtered
-    .map((dish) => {
-      const inList = state.tastingList.some((item) => item.id === dish.id);
-      return `
+    .map((dish) => `
         <article class="dish-card">
           <div class="dish-card__media" data-inspect-dish="${dish.id}">
             <img src="${dish.image}" alt="${dish.name}" loading="lazy" />
@@ -271,21 +443,14 @@ function renderMenu() {
               </span>
               ${dish.jain ? '<span class="jain-chip">Jain Option</span>' : ''}
             </div>
-            <div class="dish-card__title-row">
-              <h3 class="dish-card__title">${dish.name}</h3>
-              <span class="dish-card__price">₹${dish.price}</span>
-            </div>
+            <h3 class="dish-card__title">${dish.name}</h3>
             <p class="dish-card__desc">${dish.description}</p>
             <div class="dish-card__actions">
-              <button type="button" class="btn-add-tasting ${inList ? 'is-added' : ''}" data-add-dish="${dish.id}">
-                ${inList ? '✓ Added to Tasting List' : '+ Add to Tasting List'}
-              </button>
-              <button type="button" class="btn-inspect" data-inspect-dish="${dish.id}">View</button>
+              <button type="button" class="btn-inspect btn-inspect--full" data-inspect-dish="${dish.id}">View Dish Details</button>
             </div>
           </div>
         </article>
-      `;
-    })
+      `)
     .join('');
 }
 
@@ -302,62 +467,6 @@ function renderGallery() {
       </button>
     `
   ).join('');
-}
-
-/* ---------- Tasting List Drawer ---------- */
-function renderTastingList() {
-  tastingCountEl.textContent = String(state.tastingList.length);
-
-  if (state.tastingList.length === 0) {
-    tastingItemsEl.innerHTML = `
-      <div class="tasting-empty">
-        <p>Your Tasting List is currently empty.</p>
-        <p>Explore our Signature Menu and add your favorite chaats or Sindhi classics to include them in your table reservation.</p>
-      </div>
-    `;
-    tastingTotalEl.textContent = '₹0';
-    return;
-  }
-
-  const total = state.tastingList.reduce((sum, item) => sum + item.price, 0);
-  tastingTotalEl.textContent = `₹${total.toLocaleString('en-IN')}`;
-
-  tastingItemsEl.innerHTML = state.tastingList
-    .map(
-      (item) => `
-        <div class="tasting-item">
-          <img src="${item.image}" alt="${item.name}" />
-          <div>
-            <h4>${item.name}</h4>
-            <span>₹${item.price} • ${item.tag}</span>
-          </div>
-          <button type="button" class="tasting-item__remove" data-remove-dish="${item.id}" aria-label="Remove ${item.name}">✕</button>
-        </div>
-      `
-    )
-    .join('');
-}
-
-function toggleTastingItem(dishId) {
-  const existingIdx = state.tastingList.findIndex((item) => item.id === dishId);
-  if (existingIdx >= 0) {
-    state.tastingList.splice(existingIdx, 1);
-  } else {
-    const dish = DISHES.find((d) => d.id === dishId);
-    if (dish) state.tastingList.push(dish);
-  }
-  renderMenu();
-  renderTastingList();
-}
-
-function openTastingDrawer() {
-  tastingDrawer.classList.add('is-open');
-  tastingDrawer.setAttribute('aria-hidden', 'false');
-}
-
-function closeTastingDrawer() {
-  tastingDrawer.classList.remove('is-open');
-  tastingDrawer.setAttribute('aria-hidden', 'true');
 }
 
 /* ---------- Lightbox Viewer ---------- */
@@ -414,18 +523,12 @@ jainCheckbox.addEventListener('change', (e) => {
 });
 
 menuGrid.addEventListener('click', (e) => {
-  const addBtn = e.target.closest('[data-add-dish]');
-  if (addBtn) {
-    toggleTastingItem(addBtn.dataset.addDish);
-    return;
-  }
-
   const inspectTrigger = e.target.closest('[data-inspect-dish]');
   if (inspectTrigger) {
     const dishId = inspectTrigger.dataset.inspectDish;
     const dishItems = DISHES.map((d) => ({
       image: d.image,
-      tag: `${d.tag} • ₹${d.price}`,
+      tag: d.tag,
       title: d.name,
       desc: d.description
     }));
@@ -440,25 +543,76 @@ galleryGrid.addEventListener('click', (e) => {
   openLightbox(GALLERY_ITEMS, Number(tile.dataset.galleryIdx));
 });
 
-tastingToggleBtn.addEventListener('click', openTastingDrawer);
-tastingCloseBtn.addEventListener('click', closeTastingDrawer);
-tastingBackdrop.addEventListener('click', closeTastingDrawer);
+/* ---------- Render Catering Menu Showcase ---------- */
+function renderCateringMenu() {
+  const tier = CATERING_MENUS[state.cateringTier];
+  if (!tier || !cateringPanel) return;
 
-tastingItemsEl.addEventListener('click', (e) => {
-  const removeBtn = e.target.closest('[data-remove-dish]');
-  if (!removeBtn) return;
-  toggleTastingItem(removeBtn.dataset.removeDish);
+  const waMessage = encodeURIComponent(
+    `Namaste Hargun ji, I would like to inquire about the Kailash Parbat Caterers "${tier.title}".`
+  );
+
+  cateringPanel.innerHTML = `
+    <div class="catering-panel__top">
+      <div class="catering-panel__title">
+        <span class="badge badge--maroon">${tier.badge}</span>
+        <h4>${tier.title}</h4>
+        <p>${tier.subtitle}</p>
+      </div>
+      <a href="https://wa.me/919324772700?text=${waMessage}" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">
+        Inquire on WhatsApp
+      </a>
+    </div>
+    <div class="catering-courses">
+      ${tier.courses
+        .map(
+          (course) => `
+            <div class="catering-course">
+              <h5>${course.title}</h5>
+              <p>${course.items}</p>
+            </div>
+          `
+        )
+        .join('')}
+    </div>
+  `;
+}
+
+cateringTabs.forEach((tab) => {
+  tab.addEventListener('click', () => {
+    cateringTabs.forEach((t) => {
+      t.classList.remove('is-active');
+      t.setAttribute('aria-selected', 'false');
+    });
+    tab.classList.add('is-active');
+    tab.setAttribute('aria-selected', 'true');
+    state.cateringTier = tab.dataset.catering;
+    renderCateringMenu();
+  });
 });
 
-attachToReservationBtn.addEventListener('click', () => {
-  closeTastingDrawer();
-  const notesField = document.getElementById('resNotes');
-  if (state.tastingList.length > 0) {
-    const dishNames = state.tastingList.map((d) => d.name).join(', ');
-    notesField.value = `Pre-selected tasting dishes: ${dishNames}`;
-  }
-  document.getElementById('visit').scrollIntoView({ behavior: 'smooth' });
-});
+/* ---------- Render Verified Google Reviews ---------- */
+function renderReviews() {
+  if (!reviewsGrid) return;
+  reviewsGrid.innerHTML = GOOGLE_REVIEWS.map((rev) => {
+    const stars = '★'.repeat(rev.stars) + '☆'.repeat(5 - rev.stars);
+    return `
+      <article class="review-card ${rev.featured ? 'review-card--featured' : ''}">
+        <div class="review-card__top">
+          <div>
+            <h3 class="review-card__author">${rev.author}</h3>
+            <span class="review-card__badge">${rev.badge} • ${rev.date}</span>
+          </div>
+          <span class="review-card__stars" aria-label="${rev.stars} out of 5 stars">${stars}</span>
+        </div>
+        <p class="review-card__quote">“${rev.quote}”</p>
+        <div class="review-card__tags">
+          ${rev.tags.map((t) => `<span class="review-chip">${t}</span>`).join('')}
+        </div>
+      </article>
+    `;
+  }).join('');
+}
 
 cateringInquiryBtn.addEventListener('click', () => {
   document.getElementById('resExperience').value = 'Private Event / Catering Inquiry';
@@ -510,13 +664,24 @@ reservationForm.addEventListener('submit', (e) => {
   e.preventDefault();
   const data = new FormData(reservationForm);
   const name = data.get('guestName');
+  const phone = data.get('guestPhone');
   const guests = data.get('resGuests');
   const date = data.get('resDate');
   const time = data.get('resTime');
   const exp = data.get('resExperience');
   const diet = data.get('resDiet');
+  const notes = data.get('resNotes');
 
-  reservationSummary.textContent = `Thank you, ${name}. We have noted your request for ${guests} on ${date} at ${time} (${exp} • ${diet}). Our Colaba concierge will confirm shortly via WhatsApp or call.`;
+  reservationSummary.textContent = `Thank you, ${name}. Your visit inquiry for ${guests} on ${date} at ${time} (${exp} • ${diet}) is ready. Click below to send this directly to Mr. Hargun Mulchandani on WhatsApp, or reach us at +91 93246 48240.`;
+
+  const waText = encodeURIComponent(
+    `Namaste Kailash Parbat Colaba!\nName: ${name}\nPhone: ${phone}\nGuests: ${guests}\nDate & Time: ${date} at ${time}\nPreference: ${exp} (${diet})${notes ? `\nNotes: ${notes}` : ''}`
+  );
+  const whatsappLink = document.getElementById('whatsappInquiryLink');
+  if (whatsappLink) {
+    whatsappLink.href = `https://wa.me/919324772700?text=${waText}`;
+  }
+
   reservationForm.hidden = true;
   reservationSuccess.hidden = false;
 });
@@ -543,5 +708,6 @@ document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el))
 
 // Initialize
 renderMenu();
+renderCateringMenu();
+renderReviews();
 renderGallery();
-renderTastingList();
