@@ -210,10 +210,10 @@ const GALLERY_ITEMS = [
     size: 'normal'
   },
   {
-    image: 'assets/images/colaba-storefront-day.jpg',
-    tag: '1st Pasta Lane',
-    title: 'Colaba Flagship Facade',
-    desc: 'Our iconic red storefront on 1st Pasta Lane, Colaba.',
+    image: 'assets/images/bhel-puri.jpg',
+    tag: 'Bombay Chaat',
+    title: 'Colaba Bombay Bhel Puri',
+    desc: 'Crisp puffed rice tossed to order with fine sev, papdi, masala boondi, and fresh chutneys.',
     size: 'normal'
   },
   {
