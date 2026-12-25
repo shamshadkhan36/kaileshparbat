@@ -142,6 +142,16 @@ const DISHES = [
     image: 'assets/images/chaas-lassi.jpg',
     description:
       'Refreshing roasted-cumin & fresh coriander spiced buttermilk served alongside our signature thick churned Punjabi sweet lassi crowned with rich cream malai.'
+  },
+  {
+    id: 'dal-pakwan',
+    name: 'Classic Sindhi Dal Pakwan',
+    category: 'mains',
+    tag: 'Sindhi Classic',
+    jain: true,
+    image: 'assets/images/dal-pakwan.jpg',
+    description:
+      'Crisp, golden-fried flatbread paired with slow-simmered spiced chana dal, tangy tamarind chutney, mint chutney, and fresh toppings.'
   }
 ];
 
