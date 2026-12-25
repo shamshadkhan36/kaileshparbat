@@ -389,7 +389,7 @@ const GOOGLE_REVIEWS = [
     date: 'a month ago',
     featured: false,
     quote:
-      'Comfortable air-conditioned seating on the first floor, making it a pleasant spot to sit back and enjoy delicious chaat. Tried Special Mix Chaat, Chikoo Shake, Dry Fruit Lassi, Dahi Batata Poori, and Delhi Tikki Chaat — everything was delicious and service was prompt, warm, and courteous.',
+      'I genuinely fail to understand why this restaurant is rated 3.8! For a change, I am glad I decided to visit without referring to the ratings, because I might otherwise have missed out on such a delightful culinary experience. Comfortable air-conditioned seating on the first floor, making it a pleasant spot to sit back and enjoy delicious chaat. Tried Special Mix Chaat, Chikoo Shake, Dry Fruit Lassi, Dahi Batata Poori, and Delhi Tikki Chaat — everything was delicious and service was prompt, warm, and courteous.',
     tags: ['Dine in', 'Food 5/5', 'Service 5/5', 'AC First Floor']
   },
   {
