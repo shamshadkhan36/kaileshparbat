@@ -752,3 +752,17 @@ renderMenu();
 renderCateringMenu();
 renderReviews();
 renderGallery();
+
+/* ---------- Smart Unique-IP Visitor Counter ---------- */
+(function initVisitorCounter() {
+  const el = document.getElementById('visitorCount');
+  if (!el) return;
+  fetch('counter.php', { cache: 'no-store' })
+    .then((res) => (res.ok ? res.json() : null))
+    .then((data) => {
+      if (data && typeof data.count === 'number') {
+        el.textContent = data.count.toLocaleString('en-IN');
+      }
+    })
+    .catch(() => {});
+})();
