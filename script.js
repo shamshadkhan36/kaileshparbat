@@ -161,10 +161,10 @@ const GALLERY_ITEMS = [
     size: 'normal'
   },
   {
-    image: 'assets/images/colaba-mural.jpg',
-    tag: 'Inside Colaba',
-    title: 'Heritage Wall Mural',
-    desc: 'Illustrated story inside our Colaba dining hall chronicling our journey from Burns Road to Bombay.',
+    image: 'assets/images/pav-bhaji.jpg',
+    tag: 'Bombay Classic',
+    title: 'Buttery Mumbai Pav Bhaji',
+    desc: 'Slow-simmered spiced vegetable bhaji served piping hot with toasted buttered pav.',
     size: 'normal'
   },
   {
