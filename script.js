@@ -189,10 +189,10 @@ const GALLERY_ITEMS = [
     size: 'normal'
   },
   {
-    image: 'assets/images/dining-chandelier.jpg',
-    tag: 'First-Floor AC Hall',
-    title: 'Chandelier Family Dining Room',
-    desc: 'Comfortable air-conditioned seating upstairs for unhurried family meals.',
+    image: 'assets/images/chole-bhature.jpg',
+    tag: 'All-Time Favorite',
+    title: 'Classic Chole Bhature',
+    desc: 'Fluffy golden bhature served with slow-cooked spiced Punjabi chole and pickled onions.',
     size: 'normal'
   },
   {
