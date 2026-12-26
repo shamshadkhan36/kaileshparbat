@@ -585,10 +585,20 @@ galleryGrid.addEventListener('click', (e) => {
 });
 
 /* ---------- Render Catering Menu Showcase ---------- */
+const CATERING_PDFS = {
+  chaatparty: 'pdf/Kailash_Parbat_Modern_Chaat_Party_Menu_Logo_FontPlus2.pdf',
+  hitea: 'pdf/HI%20TEA%20MENU%20copy.pdf',
+  deluxe: 'pdf/DELUXE%20MENU%201ST%20PAGE.pdf',
+  superdeluxe: 'pdf/SUPER%20DELUXE%20MENU%201ST.pdf',
+  maharaja: 'pdf/MAHARAJA%20MENU%201ST%20PG.pdf',
+  darbar: 'pdf/DARBAR%20MENU.pdf'
+};
+
 function renderCateringMenu() {
   const tier = CATERING_MENUS[state.cateringTier];
   if (!tier || !cateringPanel) return;
 
+  const pdfUrl = CATERING_PDFS[state.cateringTier];
   const waMessage = encodeURIComponent(
     `Namaste Hargun ji, I would like to inquire about the Kailash Parbat Caterers "${tier.title}".`
   );
@@ -600,9 +610,16 @@ function renderCateringMenu() {
         <h4>${tier.title}</h4>
         <p>${tier.subtitle}</p>
       </div>
-      <a href="https://wa.me/919324772700?text=${waMessage}" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">
-        Inquire on WhatsApp
-      </a>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center;">
+        ${
+          pdfUrl
+            ? `<a href="${pdfUrl}" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">View Menu PDF ↗</a>`
+            : ''
+        }
+        <a href="https://wa.me/919324772700?text=${waMessage}" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">
+          Inquire on WhatsApp
+        </a>
+      </div>
     </div>
     <div class="catering-courses">
       ${tier.courses
